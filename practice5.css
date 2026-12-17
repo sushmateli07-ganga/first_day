@@ -1,0 +1,43 @@
+body{
+    
+}
+
+.b{ 
+    background-color: rgb(243, 216, 220) ;
+    padding: 50px;
+    border: 2px solid black;
+    margin: auto ;
+    text-align: center;
+    height: 280px;
+    width: 150px;
+    border-radius: 30px;
+   
+}
+.a{
+    padding: 20px;
+    border: 2px solid black;
+    margin: auto;
+    background-color:lavender;
+    
+} 
+.c{
+    
+    padding: 20px;
+    margin:00px;
+    height:100px ;
+    width: 100px;
+    border-radius: 100px;
+    
+    
+}
+.d{
+    border-radius: 250px;
+    height: 90px;
+    width: 100px;
+    
+    text-align: right;
+    border: 2px solid black;
+    margin: auto  ;
+    
+    
+}
